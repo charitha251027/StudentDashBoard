@@ -5,6 +5,9 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="8c13d2c4-fc01-4af9-9bfc-e97e6d14ebfd" name="Changes" comment="avg cal">
+      <change afterPath="$PROJECT_DIR$/Emp.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Line.demo.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/file.ipynb" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
     </list>
@@ -16,6 +19,7 @@
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
       <list>
+        <option value="Jupyter Notebook" />
         <option value="Python Script" />
       </list>
     </option>
@@ -37,62 +41,65 @@
 }</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.000000037722486" />
-      <entry key="MS500" value="1.032758202359904" />
-      <entry key="S2" value="1.4254318647532702" />
-      <entry key="S5" value="1.710447525823907" />
-      <entry key="S10" value="1.8428813125398125" />
-      <entry key="S30" value="1.9696359536053707" />
-      <entry key="S60" value="2.3753996147206946" />
-      <entry key="M2" value="4.134696069741084" />
-      <entry key="M5" value="10.08950461519065" />
-      <entry key="M10" value="20.049990054225187" />
-      <entry key="M15" value="29.026085845471435" />
-      <entry key="M30" value="46.25152391702935" />
-      <entry key="H1" value="60.52949029755176" />
-      <entry key="H2" value="69.8345447271705" />
-      <entry key="H4" value="75.16164654988482" />
-      <entry key="D1" value="79.98928598785734" />
-      <entry key="W1" value="80.8546606581808" />
+      <entry key="MS100" value="1.0784216936299704E-15" />
+      <entry key="MS500" value="0.0010152224906228744" />
+      <entry key="S2" value="0.18803478248987962" />
+      <entry key="S5" value="0.6701764445945253" />
+      <entry key="S10" value="1.2160538252595767" />
+      <entry key="S30" value="2.1087155174243417" />
+      <entry key="S60" value="2.4961792192002967" />
+      <entry key="M2" value="2.731184871459716" />
+      <entry key="M5" value="3.065410764454771" />
+      <entry key="M10" value="6.631974275882306" />
+      <entry key="M15" value="14.893573897373852" />
+      <entry key="M30" value="49.215607225963275" />
+      <entry key="H1" value="103.1924040531459" />
+      <entry key="H2" value="154.85637632086852" />
+      <entry key="H4" value="191.40734105865604" />
+      <entry key="D1" value="229.41815630805456" />
+      <entry key="W1" value="236.75225030991623" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="0.0" />
-      <entry key="S2" value="0.0" />
-      <entry key="S5" value="0.0" />
-      <entry key="S10" value="0.0" />
-      <entry key="S30" value="0.0" />
-      <entry key="S60" value="0.0" />
-      <entry key="M2" value="0.0" />
-      <entry key="M5" value="0.0" />
-      <entry key="M10" value="0.0" />
-      <entry key="M15" value="0.0" />
-      <entry key="M30" value="0.0" />
-      <entry key="H1" value="0.0" />
-      <entry key="H2" value="0.0" />
-      <entry key="H4" value="0.0" />
-      <entry key="D1" value="0.0" />
-      <entry key="W1" value="0.0" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0" />
+      <entry key="S5" value="1.0" />
+      <entry key="S10" value="1.0" />
+      <entry key="S30" value="1.0" />
+      <entry key="S60" value="1.0000000000000575" />
+      <entry key="M2" value="1.0000002403475752" />
+      <entry key="M5" value="1.0025899525913768" />
+      <entry key="M10" value="1.0823678283546516" />
+      <entry key="M15" value="1.2985035540985737" />
+      <entry key="M30" value="2.175133746227227" />
+      <entry key="H1" value="3.4022109115580053" />
+      <entry key="H2" value="4.458270116520451" />
+      <entry key="H4" value="5.156118487261182" />
+      <entry key="D1" value="5.847956879852293" />
+      <entry key="W1" value="5.977982448005378" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.9526380325159316" />
-      <entry key="MS500" value="1.022515999540337" />
-      <entry key="S2" value="1.4210963366564682" />
-      <entry key="S5" value="1.70819838726934" />
-      <entry key="S10" value="1.841637034373851" />
-      <entry key="S30" value="1.9689449663649137" />
-      <entry key="S60" value="2.3718625481586777" />
-      <entry key="M2" value="4.117880714020014" />
-      <entry key="M5" value="10.050095711554945" />
-      <entry key="M10" value="19.996857890691167" />
-      <entry key="M15" value="28.970402205521253" />
-      <entry key="M30" value="46.20462516723705" />
-      <entry key="H1" value="60.49830688478398" />
-      <entry key="H2" value="69.81646445589458" />
-      <entry key="H4" value="75.15189889037123" />
-      <entry key="D1" value="79.98755497448525" />
-      <entry key="W1" value="80.85441065210688" />
+      <entry key="MS100" value="2.3314201901365016E-11" />
+      <entry key="MS500" value="0.007485113475589826" />
+      <entry key="S2" value="0.3550220525594748" />
+      <entry key="S5" value="1.0304408882912517" />
+      <entry key="S10" value="1.715737128938456" />
+      <entry key="S30" value="2.8171188055271945" />
+      <entry key="S60" value="3.318567914640501" />
+      <entry key="M2" value="3.6321530423010726" />
+      <entry key="M5" value="4.024859922651159" />
+      <entry key="M10" value="7.686211076971019" />
+      <entry key="M15" value="16.164726763424092" />
+      <entry key="M30" value="51.359413033666826" />
+      <entry key="H1" value="106.56392455675982" />
+      <entry key="H2" value="159.29159417666023" />
+      <entry key="H4" value="196.54909525639533" />
+      <entry key="D1" value="235.2632141780302" />
+      <entry key="W1" value="242.72980450308114" />
     </decayedShown>
+  </component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="CurrentFile" />
   </component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 6,
@@ -103,22 +110,33 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;Python.main.executor&quot;: &quot;Run&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;python.packages.toolwindow.project.migrated.to.right.top.v2&quot;: &quot;true&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.Emp.executor": "Run",
+    "Python.Line.demo.executor": "Run",
+    "Python.main.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "git-widget-placeholder": "master",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
+    "settings.editor.selected.configurable": "com.intellij.pycharm.community.ide.impl.configuration.interpreter.PyAllInterpretersConfigurable"
   }
-}</component>
+}]]></component>
+  <component name="PyConsoleOptionsProvider">
+    <option name="myPythonConsoleState">
+      <console-settings module-name="StudentDashBoard" is-module-sdk="true">
+        <option name="myUseModuleSdk" value="true" />
+        <option name="myModuleName" value="StudentDashBoard" />
+      </console-settings>
+    </option>
+  </component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
@@ -190,7 +208,15 @@
       <option name="project" value="LOCAL" />
       <updated>1796289014886</updated>
     </task>
-    <option name="localTasksCounter" value="8" />
+    <task id="LOCAL-00008" summary="avg cal">
+      <option name="closed" value="true" />
+      <created>1796289203947</created>
+      <option name="number" value="00008" />
+      <option name="presentableId" value="LOCAL-00008" />
+      <option name="project" value="LOCAL" />
+      <updated>1796289203947</updated>
+    </task>
+    <option name="localTasksCounter" value="9" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
