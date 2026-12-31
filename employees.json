@@ -1,0 +1,37 @@
+[
+    {
+        "EmpID":101.0,
+        "EmpName":"Ravi",
+        "Salary":25000.0
+    },
+    {
+        "EmpID":102.0,
+        "EmpName":"Priya",
+        "Salary":35000.0
+    },
+    {
+        "EmpID":103.0,
+        "EmpName":"Kiran",
+        "Salary":40000.0
+    },
+    {
+        "EmpID":104.0,
+        "EmpName":"Sita",
+        "Salary":30000.0
+    },
+    {
+        "EmpID":105.0,
+        "EmpName":"Arun",
+        "Salary":45000.0
+    },
+    {
+        "EmpID":106.0,
+        "EmpName":"Anu",
+        "Salary":30000.0
+    },
+    {
+        "EmpID":107.0,
+        "EmpName":"Manoj",
+        "Salary":28000.0
+    }
+]

@@ -1,0 +1,78 @@
+[
+    {
+        "student_id": "101",
+        "name": "swathi",
+        "subjects": {
+            "python": 3.0,
+            "c": 2.0,
+            "java": 3.0
+        },
+        "study_date": "30-12-2026",
+        "total_hours": 8.0,
+        "average_hours": 2.6666666666666665,
+        "status": "Moderate Study Schedule"
+    },
+    {
+        "student_id": "102",
+        "name": "rishi",
+        "subjects": {
+            "english": 2.0,
+            "linux": 2.0,
+            "maths": 3.0
+        },
+        "study_date": "28-12-2026",
+        "total_hours": 7.0,
+        "average_hours": 2.3333333333333335,
+        "status": "Moderate Study Schedule"
+    },
+    {
+        "student_id": "103",
+        "name": "siri",
+        "subjects": {
+            "data structure": 3.0,
+            "frontend": 1.0,
+            "c": 2.0
+        },
+        "study_date": "30-12-2026",
+        "total_hours": 6.0,
+        "average_hours": 2.0,
+        "status": "Moderate Study Schedule"
+    },
+    {
+        "student_id": "104",
+        "name": "praveen sai",
+        "subjects": {
+            "data structure": 2.0,
+            "python": 3.0,
+            "java": 1.0
+        },
+        "study_date": "30-12-2026",
+        "total_hours": 6.0,
+        "average_hours": 2.0,
+        "status": "Moderate Study Schedule"
+    },
+    {
+        "student_id": "105",
+        "name": "ravi",
+        "subjects": {
+            "c": 2.0,
+            "english": 3.0
+        },
+        "study_date": "30-12-2026",
+        "total_hours": 5.0,
+        "average_hours": 2.5,
+        "status": "Moderate Study Schedule"
+    },
+    {
+        "student_id": "106",
+        "name": "snehitha",
+        "subjects": {
+            "c+": 3.0,
+            "linux": 1.0
+        },
+        "study_date": "30-12-2026",
+        "total_hours": 4.0,
+        "average_hours": 2.0,
+        "status": "Increase Study Hours"
+    }
+]
