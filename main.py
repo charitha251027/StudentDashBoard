@@ -5,11 +5,9 @@ import json
 import pandas as pd
 import matplotlib.pyplot as plt
 
-
 # File names
 JSON_FILE = "students.json"
 CSV_FILE = "students.csv"
-
 
 # Lambda function
 calculate_average = lambda total, count: total / count
@@ -559,8 +557,8 @@ def student_study_hours_line_chart(students):
     plt.tight_layout()
     plt.show()
 
-def student_study_hours_bar_chart(students):
 
+def student_study_hours_bar_chart(students):
     # Read JSON file
     df = pd.read_json("students.json")
     # Select required columns
@@ -590,6 +588,7 @@ def student_study_hours_bar_chart(students):
     plt.tight_layout()
     plt.show()
 
+
 def pie_chart(students):
     names = []
     study_hours = []
@@ -600,6 +599,7 @@ def pie_chart(students):
     if len(study_hours) == 0:
         print("No study hour data available!")
         return
+
     plt.figure(figsize=(7, 7))
     plt.pie(
         study_hours,
@@ -611,14 +611,34 @@ def pie_chart(students):
     plt.show()
 
 
+def student_study_hours_histogram(students):
+    study_hours = []
+    for student in students:
+        if student.total_hours is not None:
+            study_hours.append(student.total_hours)
+    if len(study_hours) == 0:
+        print("No study hour data available!")
+        return
+    plt.figure(figsize=(8, 5))
+    plt.hist(study_hours, bins=5, edgecolor='black')
+    plt.title("Student Study Hours Distribution")
+    plt.xlabel("Study Hours")
+    plt.ylabel("Number of Students")
+
+    plt.grid(axis='y')
+
+    plt.show()
+
+
 # Data Visualization submenu
-def data_visualization_menu(students, student_study_hours_Pie_chart=None):
+def data_visualization_menu(students):
     while True:
         print("\n--- DATA VISUALIZATION ---")
         print("1. Student Study Hours - Line Chart")
         print("2. Display Student Study Hours - Bar Chart")
-        print("3.Display Student Study Hours - pie Chart")
-        print("4. Back to Main Menu")
+        print("3.Display Student study Hours - pie chart")
+        print("4.Display Student Study Hours - histogram chart")
+        print("5.Back to Main Menu")
 
         choice = input("\nEnter your choice: ").strip()
 
@@ -630,13 +650,17 @@ def data_visualization_menu(students, student_study_hours_Pie_chart=None):
         elif choice == "3":
 
             pie_chart(students)
+        elif choice == "4":
+            student_study_hours_histogram(students)
 
 
 
-
-        elif choice=="4":
-
+        elif choice == "5":
             break
+
+
+
+
 
 
         else:
