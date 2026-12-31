@@ -4,7 +4,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="8c13d2c4-fc01-4af9-9bfc-e97e6d14ebfd" name="Changes" comment="adding all the charts and seaborn and plotly in the project">
+    <list default="true" id="8c13d2c4-fc01-4af9-9bfc-e97e6d14ebfd" name="Changes" comment="today added histogram chart">
+      <change afterPath="$PROJECT_DIR$/main1.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
     </list>
@@ -38,61 +39,61 @@
 }</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0003830982221693" />
-      <entry key="S2" value="1.1446740914762468" />
-      <entry key="S5" value="1.5732156627379719" />
-      <entry key="S10" value="2.0181227452156483" />
-      <entry key="S30" value="2.5773418374571673" />
-      <entry key="S60" value="2.7733535747939038" />
-      <entry key="M2" value="2.9008025737803043" />
-      <entry key="M5" value="4.42280673953337" />
-      <entry key="M10" value="9.84407552578725" />
-      <entry key="M15" value="16.262099766457602" />
-      <entry key="M30" value="42.083030086390266" />
-      <entry key="H1" value="93.9647064223778" />
-      <entry key="H2" value="154.274177804522" />
-      <entry key="H4" value="201.99827066599167" />
-      <entry key="D1" value="255.44082511627687" />
-      <entry key="W1" value="266.16316062963875" />
+      <entry key="MS100" value="1.0000118891079708" />
+      <entry key="MS500" value="1.1048951352404637" />
+      <entry key="S2" value="1.8048046919674667" />
+      <entry key="S5" value="2.604058044188883" />
+      <entry key="S10" value="3.150268750969563" />
+      <entry key="S30" value="3.693215343054455" />
+      <entry key="S60" value="4.3681629714296015" />
+      <entry key="M2" value="6.6588268234215855" />
+      <entry key="M5" value="12.011399104486362" />
+      <entry key="M10" value="19.007684070205265" />
+      <entry key="M15" value="25.885764682021847" />
+      <entry key="M30" value="51.53478498225772" />
+      <entry key="H1" value="103.31273214455256" />
+      <entry key="H2" value="164.75826405890845" />
+      <entry key="H4" value="214.06697285014292" />
+      <entry key="D1" value="269.8259871537478" />
+      <entry key="W1" value="281.07169745148997" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
       <entry key="MS500" value="0.0" />
-      <entry key="S2" value="1.3246663113013462E-179" />
-      <entry key="S5" value="2.810881884685311E-72" />
-      <entry key="S10" value="1.6765684849374064E-36" />
-      <entry key="S30" value="1.187974452081516E-12" />
-      <entry key="S60" value="1.0900088367768046E-6" />
-      <entry key="M2" value="0.0010521535980710104" />
-      <entry key="M5" value="0.0734303897851498" />
-      <entry key="M10" value="0.3572605021475542" />
-      <entry key="M15" value="0.6726286587215401" />
-      <entry key="M30" value="1.6287078963788546" />
-      <entry key="H1" value="3.0976217582441894" />
-      <entry key="H2" value="4.559244604324169" />
-      <entry key="H4" value="5.6208476516109" />
-      <entry key="D1" value="6.744067271703565" />
-      <entry key="W1" value="6.962739345688467" />
+      <entry key="S2" value="5.3534360185595E-223" />
+      <entry key="S5" value="1.2343918527654847E-89" />
+      <entry key="S10" value="3.5133913143364535E-45" />
+      <entry key="S30" value="1.5202284042576878E-15" />
+      <entry key="S60" value="3.8992482835139894E-8" />
+      <entry key="M2" value="1.9900068901700405E-4" />
+      <entry key="M5" value="0.03772124407971063" />
+      <entry key="M10" value="0.25605902730539265" />
+      <entry key="M15" value="0.538698077240918" />
+      <entry key="M30" value="1.4575660061228444" />
+      <entry key="H1" value="2.930359481960786" />
+      <entry key="H2" value="4.434443747251692" />
+      <entry key="H4" value="5.5433837308152984" />
+      <entry key="D1" value="6.728486961070805" />
+      <entry key="W1" value="6.9604391397949374" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.8888426811665702" />
-      <entry key="MS500" value="0.9770806346339037" />
-      <entry key="S2" value="1.133688379083874" />
-      <entry key="S5" value="1.5055487815825115" />
-      <entry key="S10" value="1.9047712279379374" />
-      <entry key="S30" value="2.490885653974531" />
-      <entry key="S60" value="2.7200926330786612" />
-      <entry key="M2" value="2.872183586123971" />
-      <entry key="M5" value="4.480363202523264" />
-      <entry key="M10" value="10.186250117599386" />
-      <entry key="M15" value="16.918304564919403" />
-      <entry key="M30" value="43.690104396300754" />
-      <entry key="H1" value="97.03722928538686" />
-      <entry key="H2" value="158.81208915814776" />
-      <entry key="H4" value="207.60484917652573" />
-      <entry key="D1" value="262.1818251255993" />
-      <entry key="W1" value="273.12544178714217" />
+      <entry key="MS100" value="0.9659478929245336" />
+      <entry key="MS500" value="1.097405679878591" />
+      <entry key="S2" value="1.8018605561019974" />
+      <entry key="S5" value="2.6023239636422737" />
+      <entry key="S10" value="3.1492017060944817" />
+      <entry key="S30" value="3.692680103418014" />
+      <entry key="S60" value="4.365987468221469" />
+      <entry key="M2" value="6.653173576336499" />
+      <entry key="M5" value="12.0407842631968" />
+      <entry key="M10" value="19.252813421134487" />
+      <entry key="M15" value="26.411223784807603" />
+      <entry key="M30" value="52.972943907964535" />
+      <entry key="H1" value="106.21932354413832" />
+      <entry key="H2" value="169.17194600249996" />
+      <entry key="H4" value="219.59627776231036" />
+      <entry key="D1" value="276.5514128735643" />
+      <entry key="W1" value="288.03167840208033" />
     </decayedShown>
   </component>
   <component name="ProblemsViewState">
@@ -107,25 +108,26 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;Python.Emp.executor&quot;: &quot;Run&quot;,
-    &quot;Python.Line.demo.executor&quot;: &quot;Run&quot;,
-    &quot;Python.main.executor&quot;: &quot;Run&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;python.packages.toolwindow.project.migrated.to.right.top.v2&quot;: &quot;true&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;com.intellij.pycharm.community.ide.impl.configuration.interpreter.PyAllInterpretersConfigurable&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.Emp.executor": "Run",
+    "Python.Line.demo.executor": "Run",
+    "Python.main.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "git-widget-placeholder": "master",
+    "last_opened_file_path": "C:/Users/chari/PycharmProjects/StudentDashBoard",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
+    "settings.editor.selected.configurable": "com.intellij.pycharm.community.ide.impl.configuration.interpreter.PyAllInterpretersConfigurable"
   }
-}</component>
+}]]></component>
   <component name="PyConsoleOptionsProvider">
     <option name="myPythonConsoleState">
       <console-settings module-name="StudentDashBoard" is-module-sdk="true">
@@ -133,6 +135,11 @@
         <option name="myModuleName" value="StudentDashBoard" />
       </console-settings>
     </option>
+  </component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\chari\PycharmProjects\StudentDashBoard" />
+    </key>
   </component>
   <component name="SharedIndexes">
     <attachedChunks>
@@ -221,7 +228,23 @@
       <option name="project" value="LOCAL" />
       <updated>1798631555807</updated>
     </task>
-    <option name="localTasksCounter" value="10" />
+    <task id="LOCAL-00010" summary="today added bar chart and pie chart">
+      <option name="closed" value="true" />
+      <created>1798706428850</created>
+      <option name="number" value="00010" />
+      <option name="presentableId" value="LOCAL-00010" />
+      <option name="project" value="LOCAL" />
+      <updated>1798706428850</updated>
+    </task>
+    <task id="LOCAL-00011" summary="today added histogram chart">
+      <option name="closed" value="true" />
+      <created>1798706673808</created>
+      <option name="number" value="00011" />
+      <option name="presentableId" value="LOCAL-00011" />
+      <option name="project" value="LOCAL" />
+      <updated>1798706673808</updated>
+    </task>
+    <option name="localTasksCounter" value="12" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -231,6 +254,8 @@
     <MESSAGE value="intial commit" />
     <MESSAGE value="avg cal" />
     <MESSAGE value="adding all the charts and seaborn and plotly in the project" />
-    <option name="LAST_COMMIT_MESSAGE" value="adding all the charts and seaborn and plotly in the project" />
+    <MESSAGE value="today added bar chart and pie chart" />
+    <MESSAGE value="today added histogram chart" />
+    <option name="LAST_COMMIT_MESSAGE" value="today added histogram chart" />
   </component>
 </project>
